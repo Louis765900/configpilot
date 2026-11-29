@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-11-29",
   "summary": {
-    "officialCandidates": 234,
-    "collected": 234,
+    "officialCandidates": 235,
+    "collected": 235,
     "remaining": 0,
     "failures": 0,
     "byStatus": {
       "insufficient-metadata": 0,
-      "page-metadata": 224,
+      "page-metadata": 225,
       "structured-product": 10
     }
   },
@@ -3666,6 +3666,34 @@
           "b860m",
           "ex",
           "v5"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
+      "candidateId": "candidate-904f666d73b57938",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml",
+      "checkedAt": "2026-11-29",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "ASSASSIN V VISION - DeepCool",
+        "description": "The ASSASSIN V VISION redefines flagship air cooling with a next-generation VC 2.0 vapor chamber, eight heat pipes, and a powerful 140mm fan for elevated thermal performance. Enhanced with a stunning 4.5-inch LCD display, it brings together extreme cooling and immersive visual control—redefining what air cooling can be. - DeepCool was founded with the mission of providing professional, innovative, high-performance PC hardware and high-quality thermal solutions for enthusiasts across the world.",
+        "canonicalUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "assassin",
+          "vision",
+          "v"
         ]
       },
       "review": {

@@ -1703,6 +1703,27 @@
       "promotionBlocker": "La nature commerciale du résultat ne peut pas être établie automatiquement."
     },
     {
+      "id": "candidate-904f666d73b57938",
+      "sourceId": "deepcool-official-index",
+      "externalId": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml",
+      "kind": "product-candidate",
+      "label": "DeepCool ASSASSIN V VISION 4.5 LCD Screen Air Cooler with Vapor Chamber 2.0",
+      "description": "Référence repérée dans l’index officiel DeepCool; caractéristiques à contrôler sur la fiche constructeur.",
+      "url": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml",
+      "brand": "DeepCool",
+      "category": "cooling",
+      "query": "deepcool-cooling",
+      "confidence": "Moyenne",
+      "score": 0.9,
+      "duplicate": false,
+      "status": "À vérifier",
+      "firstSeenAt": "2026-11-29",
+      "triage": "needs-review",
+      "triageReason": "La nature commerciale du résultat ne peut pas être établie automatiquement.",
+      "promotable": false,
+      "promotionBlocker": "La nature commerciale du résultat ne peut pas être établie automatiquement."
+    },
+    {
       "id": "candidate-ee25f9f2c498cc16",
       "sourceId": "deepcool-official-index",
       "externalId": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-VC-ELITE-Vapor-Chamber-Elite-CPU-Air-Cooler/2025/21850.shtml",

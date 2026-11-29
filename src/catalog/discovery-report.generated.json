@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-11-29",
   "collection": {
-    "date": "2026-11-22",
+    "date": "2026-11-29",
     "status": "success",
     "queriesAttempted": 89,
     "queriesCompleted": 89,
@@ -34,8 +34,8 @@
     "registeredBrands": 55,
     "registeredCategories": 9,
     "categoriesWithCandidates": 9,
-    "candidates": 543,
-    "officialCandidates": 234,
+    "candidates": 544,
+    "officialCandidates": 235,
     "hardwareIdentifiers": 293,
     "rejected": 2
   },
@@ -81,8 +81,8 @@
       "observedBrands": [
         "DeepCool"
       ],
-      "candidates": 155,
-      "officialCandidates": 155,
+      "candidates": 156,
+      "officialCandidates": 156,
       "promotable": 0,
       "hardwareIdentifiers": 0,
       "rejected": 0

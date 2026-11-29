@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-11-29",
   "policy": {
     "pageBudget": 20,
     "fieldLimit": 80,
@@ -14,12 +14,12 @@
     "publishAutomatically": false
   },
   "summary": {
-    "eligibleCandidates": 234,
-    "collected": 234,
+    "eligibleCandidates": 235,
+    "collected": 235,
     "remaining": 0,
     "failures": 0,
-    "rawValues": 4127,
-    "normalizedValues": 575,
+    "rawValues": 4145,
+    "normalizedValues": 579,
     "byCategory": {
       "motherboard": {
         "records": 5,
@@ -38,14 +38,14 @@
         "normalizedValues": 17
       },
       "cooling": {
-        "records": 155,
-        "normalizedValues": 445
+        "records": 156,
+        "normalizedValues": 449
       }
     },
     "byConfidence": {
       "high": 78,
-      "medium": 384,
-      "low": 113
+      "medium": 387,
+      "low": 114
     }
   },
   "lastRun": {
@@ -53,8 +53,8 @@
     "collected": 1,
     "limit": 20,
     "mode": "network",
-    "rawValues": 15,
-    "normalizedValues": 3,
+    "rawValues": 18,
+    "normalizedValues": 4,
     "errors": []
   },
   "records": [
@@ -19376,6 +19376,169 @@
         "memorySlots",
         "pcie",
         "wifi"
+      ],
+      "review": {
+        "status": "pending",
+        "reason": "Caractéristiques extraites automatiquement des pages officielles : valeurs brutes conservées, valeurs normalisées à relire. Une caractéristique absente reste inconnue et ne vaut pas une réponse négative."
+      }
+    },
+    {
+      "candidateId": "candidate-904f666d73b57938",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml",
+      "collectedAt": "2026-11-29",
+      "coverage": {
+        "rawFields": 18,
+        "normalized": 4
+      },
+      "rawFields": [
+        {
+          "field": "Product Dimensions",
+          "value": "151×117×165 mm(L×W×H)",
+          "method": "spec-table"
+        },
+        {
+          "field": "Heatsink Dimensions",
+          "value": "145×115×160 mm(L×W×H)",
+          "method": "spec-table"
+        },
+        {
+          "field": "Net Weight",
+          "value": "1590 g",
+          "method": "spec-table"
+        },
+        {
+          "field": "Heatpipe",
+          "value": "Ø6 mm×8 pcs",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Dimensions",
+          "value": "140×140×38 mm",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Speed",
+          "value": "500~1850 RPM±10%, 0 RPM<5 % PWM",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Motor",
+          "value": "3-phase，6-slot，4-pole",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Airflow",
+          "value": "102.66 CFM",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Air Pressure",
+          "value": "3.36 mmAq",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Noise",
+          "value": "≤31.38 dB(A)",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Connector",
+          "value": "4-pin PWM",
+          "method": "spec-table"
+        },
+        {
+          "field": "Bearing Type",
+          "value": "Hybrid Hydraulic Bearing",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Rated Voltage",
+          "value": "12 VDC",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Rated Current",
+          "value": "0.46 A",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Power Consumption",
+          "value": "5.52 W",
+          "method": "spec-table"
+        },
+        {
+          "field": "EAN",
+          "value": "6933412730330",
+          "method": "spec-table"
+        },
+        {
+          "field": "P/N",
+          "value": "R-AS5-BKNPMVV-G",
+          "method": "spec-table"
+        },
+        {
+          "field": "og:description",
+          "value": "The ASSASSIN V VISION redefines flagship air cooling with a next-generation VC 2.0 vapor chamber, eight heat pipes, and a powerful 140mm fan for elevated thermal performance. Enhanced with a stunning 4.5-inch LCD display, it brings together extreme cooling and immersive visual control—redefining what air cooling can be. - DeepCool was founded with the mission of providing professional, innovative,",
+          "method": "meta"
+        }
+      ],
+      "specs": [
+        {
+          "field": "coolerType",
+          "label": "Type",
+          "rawField": "og:description",
+          "rawValue": "The ASSASSIN V VISION redefines flagship air cooling with a next-generation VC 2.0 vapor chamber, eight heat pipes, and a powerful 140mm fan for elevated thermal performance. Enhanced with a stunning 4.5-inch LCD display, it brings together",
+          "value": "Air",
+          "unit": null,
+          "method": "meta",
+          "confidence": "low",
+          "sourceUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml",
+          "collectedAt": "2026-11-29"
+        },
+        {
+          "field": "coolerHeight",
+          "label": "Hauteur",
+          "rawField": "Product Dimensions",
+          "rawValue": "151×117×165 mm(L×W×H)",
+          "value": 165,
+          "unit": "mm",
+          "method": "spec-table",
+          "confidence": "medium",
+          "sourceUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml",
+          "collectedAt": "2026-11-29"
+        },
+        {
+          "field": "fanSize",
+          "label": "Taille des ventilateurs",
+          "rawField": "Fan Dimensions",
+          "rawValue": "140×140×38 mm",
+          "value": 140,
+          "unit": "mm",
+          "method": "spec-table",
+          "confidence": "medium",
+          "sourceUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml",
+          "collectedAt": "2026-11-29"
+        },
+        {
+          "field": "dimensions",
+          "label": "Dimensions",
+          "rawField": "Product Dimensions",
+          "rawValue": "151×117×165 mm(L×W×H)",
+          "value": "151 × 117 × 165 mm",
+          "unit": null,
+          "method": "spec-table",
+          "confidence": "medium",
+          "sourceUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/ASSASSIN-V-VISION-4.5-LCD-Screen-Air-Cooler-with-Vapor-Chamber-2.0/2026/23191.shtml",
+          "collectedAt": "2026-11-29"
+        }
+      ],
+      "missingFields": [
+        "sockets",
+        "radiatorSize",
+        "fanCount"
       ],
       "review": {
         "status": "pending",
