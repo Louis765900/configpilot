@@ -6008,6 +6008,27 @@
       "promotionBlocker": "Identifiant technique d’une puce ou d’un sous-système PCI, pas une référence commerciale garantie."
     },
     {
+      "id": "candidate-b16e97aa503d518c",
+      "sourceId": "pci-ids",
+      "externalId": "10ec:9100",
+      "kind": "hardware-identifier",
+      "label": "Realtek RTL9100 SATA Controller",
+      "description": "Identifiant matériel PCI 10ec:9100; modèle commercial à confirmer.",
+      "url": "https://pci-ids.ucw.cz/read/PC/10ec/9100",
+      "brand": "Realtek",
+      "category": "storage",
+      "query": "pci.ids",
+      "confidence": "Faible",
+      "score": 0.45,
+      "duplicate": false,
+      "status": "À vérifier",
+      "firstSeenAt": "2026-12-06",
+      "triage": "hardware-identifier",
+      "triageReason": "Identifiant technique d’une puce ou d’un sous-système PCI, pas une référence commerciale garantie.",
+      "promotable": false,
+      "promotionBlocker": "Identifiant technique d’une puce ou d’un sous-système PCI, pas une référence commerciale garantie."
+    },
+    {
       "id": "candidate-1b283e8bcfe32df1",
       "sourceId": "pci-ids",
       "externalId": "10ec:5762",

@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-12-06",
   "summary": {
-    "officialCandidates": 235,
-    "collected": 235,
+    "officialCandidates": 239,
+    "collected": 239,
     "remaining": 0,
     "failures": 0,
     "byStatus": {
       "insufficient-metadata": 0,
-      "page-metadata": 225,
+      "page-metadata": 229,
       "structured-product": 10
     }
   },
   "lastRun": {
-    "attempted": 1,
-    "collected": 1,
+    "attempted": 4,
+    "collected": 4,
     "limit": 20,
     "errors": []
   },
@@ -496,6 +496,36 @@
           "pro",
           "se",
           "ws"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
+      "candidateId": "candidate-1423fece6d2bbd9c",
+      "sourceId": "seasonic-official-index",
+      "category": "psu",
+      "brand": "Seasonic",
+      "officialUrl": "https://seasonic.com/vertex-px-atx-3-1-v2/",
+      "checkedAt": "2026-12-06",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "VERTEX PX ATX 3.1 v2",
+        "description": "Seasonic VERTEX PX PSU, features a platinum efficiency rating for exceptional energy savings and stable performance. Designed for demanding setups.",
+        "canonicalUrl": "https://seasonic.com/vertex-px-atx-3-1-v2/"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "vertex",
+          "px",
+          "v2",
+          "1",
+          "3"
         ]
       },
       "review": {
@@ -3313,6 +3343,37 @@
       }
     },
     {
+      "candidateId": "candidate-7df012f8c697b03d",
+      "sourceId": "seasonic-official-index",
+      "category": "psu",
+      "brand": "Seasonic",
+      "officialUrl": "https://seasonic.com/vertex-px-white-atx-3-1-v2/",
+      "checkedAt": "2026-12-06",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "VERTEX PX White ATX 3.1 v2",
+        "description": "Seasonic VERTEX PX-1200 White ATX 3.1 v2 features 1200 W of 80 PLUS Platinum power, dual native 12V-2x6 connectors and two dual-color GPU power cables.",
+        "canonicalUrl": "https://seasonic.com/vertex-px-white-atx-3-1-v2/"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "vertex",
+          "white",
+          "px",
+          "v2",
+          "1",
+          "3"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
       "candidateId": "candidate-7ec6daaf4fca7e5b",
       "sourceId": "deepcool-official-index",
       "category": "cooling",
@@ -3847,6 +3908,37 @@
       }
     },
     {
+      "candidateId": "candidate-986840dfca71f1ca",
+      "sourceId": "seasonic-official-index",
+      "category": "psu",
+      "brand": "Seasonic",
+      "officialUrl": "https://seasonic.com/vertex-gx-white-atx-3-1-v2/",
+      "checkedAt": "2026-12-06",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "VERTEX GX White ATX 3.1 v2",
+        "description": "Seasonic VERTEX GX-1200 White ATX 3.1 v2 features 1200 W of 80 PLUS Gold power, dual native 12V-2x6 connectors and two dual-color GPU power cables.",
+        "canonicalUrl": "https://seasonic.com/vertex-gx-white-atx-3-1-v2/"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "vertex",
+          "white",
+          "gx",
+          "v2",
+          "1",
+          "3"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
       "candidateId": "candidate-9877ee934b22b1dc",
       "sourceId": "patriot-official-index",
       "category": "ram",
@@ -4313,6 +4405,36 @@
           "viper",
           "ddr3",
           "dram",
+          "3"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
+      "candidateId": "candidate-aa977eb099f18b3e",
+      "sourceId": "seasonic-official-index",
+      "category": "psu",
+      "brand": "Seasonic",
+      "officialUrl": "https://seasonic.com/vertex-gx-atx-3-1-v2/",
+      "checkedAt": "2026-12-06",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "VERTEX GX ATX 3.1 v2",
+        "description": "Seasonic VERTEX GX-1200 ATX 3.1 v2 delivers 1200 W of 80 PLUS Gold power with dual native 12V-2x6 connectors, dual-color cables and a 12-year warranty.",
+        "canonicalUrl": "https://seasonic.com/vertex-gx-atx-3-1-v2/"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "vertex",
+          "gx",
+          "v2",
+          "1",
           "3"
         ]
       },
