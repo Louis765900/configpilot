@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-13",
   "summary": {
-    "officialCandidates": 239,
-    "collected": 239,
+    "officialCandidates": 245,
+    "collected": 245,
     "remaining": 0,
     "failures": 0,
     "byStatus": {
       "insufficient-metadata": 0,
-      "page-metadata": 229,
-      "structured-product": 10
+      "page-metadata": 234,
+      "structured-product": 11
     }
   },
   "lastRun": {
-    "attempted": 4,
-    "collected": 4,
+    "attempted": 6,
+    "collected": 6,
     "limit": 20,
     "errors": []
   },
@@ -289,6 +289,38 @@
           "digital",
           "ak620",
           "se"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
+      "candidateId": "candidate-0ce0d81608210a1b",
+      "sourceId": "fractal-official-index",
+      "category": "case",
+      "brand": "Fractal Design",
+      "officialUrl": "https://www.fractal-design.com/products/cases/torrent-series/torrent-2/",
+      "checkedAt": "2026-12-13",
+      "status": "structured-product",
+      "identity": {
+        "name": "Torrent 2 Ambience Pro RGB Black TG Light Tint",
+        "sku": "FD-C-TOR2A-05",
+        "gtin13": "7340172712114",
+        "brand": "Fractal Design"
+      },
+      "page": {
+        "title": "Torrent 2 Ambience Pro RGB Black TG Light Tint",
+        "description": "Engineered to maximize airflow out of the box, Torrent 2 combines two powerful Momentum 20 fans with an aerodynamic interior that directs and accelerates air through your system. Refined architectural design, room for high-end hardware, and atmospheric lighting options complete a case crafted for all-out performance.",
+        "canonicalUrl": "https://www.fractal-design.com/products/cases/torrent-series/torrent-2/torrent-2-ambience-pro-rgb-black-tg-light-tint/"
+      },
+      "properties": [],
+      "match": {
+        "score": 0.22,
+        "signals": [
+          "torrent",
+          "2"
         ]
       },
       "review": {
@@ -636,6 +668,33 @@
         "score": 1.0,
         "signals": [
           "lp240"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
+      "candidateId": "candidate-18d0cc43c4085a57",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LS360-PRO-High-Performance-360mm-Liquid-CPU-Cooler/2026/22697.shtml",
+      "checkedAt": "2026-12-13",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "LS360 PRO - DeepCool",
+        "description": "The DeepCool LS360 PRO premium liquid cooler maximizes cooling performance and low-noise efficiency with a 360mm radiator, three FL12 SE ARGB PWM fans, and an infinity mirror cap design. - DeepCool was founded with the mission of providing professional, innovative, high-performance PC hardware and high-quality thermal solutions for enthusiasts across the world.",
+        "canonicalUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LS360-PRO-High-Performance-360mm-Liquid-CPU-Cooler/2026/22697.shtml"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "ls360",
+          "pro"
         ]
       },
       "review": {
@@ -1500,6 +1559,33 @@
       }
     },
     {
+      "candidateId": "candidate-40636ba01c165817",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LE360-LITE-360mm-Liquid-CPU-Cooler/2026/23742.shtml",
+      "checkedAt": "2026-12-13",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "LE360 LITE - DeepCool",
+        "description": "The LE360 LITE combines expansive ARGB lighting with three high-performance ARGB fans, delivering powerful airflow through the radiator for efficient cooling. - DeepCool was founded with the mission of providing professional, innovative, high-performance PC hardware and high-quality thermal solutions for enthusiasts across the world.",
+        "canonicalUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LE360-LITE-360mm-Liquid-CPU-Cooler/2026/23742.shtml"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "le360",
+          "lite"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
       "candidateId": "candidate-417e449fe469808c",
       "sourceId": "deepcool-official-index",
       "category": "cooling",
@@ -1520,6 +1606,34 @@
           "ak500",
           "dark",
           "zero"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
+      "candidateId": "candidate-41ccaddd292e6a90",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/AG400-ARGB-SE-120mm-CPU-Cooler/2026/22696.shtml",
+      "checkedAt": "2026-12-13",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "AG400 ARGB SE - DeepCool",
+        "description": "The DeepCool AG400 ARGB SE is a single tower 120mm CPU cooler that builds upon our legacy for high-quality cooling performance but stripped down for a streamlined and efficient package. - DeepCool was founded with the mission of providing professional, innovative, high-performance PC hardware and high-quality thermal solutions for enthusiasts across the world.",
+        "canonicalUrl": "https://global.deepcool.com/products/Cooling/cpuaircoolers/AG400-ARGB-SE-120mm-CPU-Cooler/2026/22696.shtml"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "ag400",
+          "argb",
+          "se"
         ]
       },
       "review": {
@@ -5224,6 +5338,34 @@
       }
     },
     {
+      "candidateId": "candidate-c9481d733e1acd35",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LE360-INF-GT-Infinity-Mirror-Gravity-Align-Liquid-Cooler-with-2nd-Lighting-Design-Pump-Cover/2026/23473.shtml",
+      "checkedAt": "2026-12-13",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "LE360 INF GT - DeepCool",
+        "description": "The LE360 INF GT combines reliable cooling with a clean design. Two magnetic logo plate options bring added flexibility to the ARGB look. The pre-installed 360 mm single-frame fan delivers strong airflow through the radiator while simplifying installation. - DeepCool was founded with the mission of providing professional, innovative, high-performance PC hardware and high-quality thermal solutions for enthusiasts across the world.",
+        "canonicalUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LE360-INF-GT-Infinity-Mirror-Gravity-Align-Liquid-Cooler-with-2nd-Lighting-Design-Pump-Cover/2026/23473.shtml"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "le360",
+          "inf",
+          "gt"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
       "candidateId": "candidate-ca873ff7277b244b",
       "sourceId": "deepcool-official-index",
       "category": "cooling",
@@ -6257,6 +6399,33 @@
           "ag500",
           "argb",
           "bk"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
+      "candidateId": "candidate-f1231355a50f7688",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LE240-LITE-240mm-Liquid-CPU-Cooler/2026/23744.shtml",
+      "checkedAt": "2026-12-13",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "LE240 LITE - DeepCool",
+        "description": "The LE240 LITE combines expansive ARGB lighting with two high-performance ARGB fans, delivering powerful airflow through the radiator for efficient cooling. - DeepCool was founded with the mission of providing professional, innovative, high-performance PC hardware and high-quality thermal solutions for enthusiasts across the world.",
+        "canonicalUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LE240-LITE-240mm-Liquid-CPU-Cooler/2026/23744.shtml"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "le240",
+          "lite"
         ]
       },
       "review": {

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-13",
   "collection": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "status": "failed",
     "queriesAttempted": 89,
     "queriesCompleted": 0,
@@ -124,8 +124,8 @@
     "registeredBrands": 55,
     "registeredCategories": 9,
     "categoriesWithCandidates": 9,
-    "candidates": 548,
-    "officialCandidates": 239,
+    "candidates": 554,
+    "officialCandidates": 245,
     "hardwareIdentifiers": 294,
     "rejected": 2
   },
@@ -148,8 +148,8 @@
       "observedBrands": [
         "Fractal Design"
       ],
-      "candidates": 5,
-      "officialCandidates": 5,
+      "candidates": 6,
+      "officialCandidates": 6,
       "promotable": 0,
       "hardwareIdentifiers": 0,
       "rejected": 0
@@ -171,8 +171,8 @@
       "observedBrands": [
         "DeepCool"
       ],
-      "candidates": 156,
-      "officialCandidates": 156,
+      "candidates": 161,
+      "officialCandidates": 161,
       "promotable": 0,
       "hardwareIdentifiers": 0,
       "rejected": 0
