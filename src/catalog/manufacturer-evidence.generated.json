@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-20",
   "summary": {
-    "officialCandidates": 245,
-    "collected": 245,
+    "officialCandidates": 246,
+    "collected": 246,
     "remaining": 0,
     "failures": 0,
     "byStatus": {
       "insufficient-metadata": 0,
-      "page-metadata": 234,
+      "page-metadata": 235,
       "structured-product": 11
     }
   },
   "lastRun": {
-    "attempted": 6,
-    "collected": 6,
+    "attempted": 1,
+    "collected": 1,
     "limit": 20,
     "errors": []
   },
@@ -2402,6 +2402,36 @@
         "score": 1.0,
         "signals": [
           "lm240"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
+    {
+      "candidateId": "candidate-62bb4ec491dd3238",
+      "sourceId": "seasonic-official-index",
+      "category": "psu",
+      "brand": "Seasonic",
+      "officialUrl": "https://seasonic.com/core-gx-atx-3-v3/",
+      "checkedAt": "2026-12-20",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "CORE GX ATX 3.1 v3",
+        "description": "Discover Seasonic CORE GX v3: fully modular ATX 3.1 power supplies from 650 W to 1000 W, with 80 PLUS Gold efficiency and a redesigned S-shaped grille.",
+        "canonicalUrl": "https://seasonic.com/core-gx-atx-3-v3/"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "core",
+          "gx",
+          "v3",
+          "1",
+          "3"
         ]
       },
       "review": {

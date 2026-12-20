@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-20",
   "collection": {
-    "date": "2026-12-13",
+    "date": "2026-12-20",
     "status": "failed",
     "queriesAttempted": 89,
     "queriesCompleted": 0,
@@ -124,8 +124,8 @@
     "registeredBrands": 55,
     "registeredCategories": 9,
     "categoriesWithCandidates": 9,
-    "candidates": 554,
-    "officialCandidates": 245,
+    "candidates": 555,
+    "officialCandidates": 246,
     "hardwareIdentifiers": 294,
     "rejected": 2
   },
@@ -293,8 +293,8 @@
       "observedBrands": [
         "Seasonic"
       ],
-      "candidates": 39,
-      "officialCandidates": 39,
+      "candidates": 40,
+      "officialCandidates": 40,
       "promotable": 0,
       "hardwareIdentifiers": 0,
       "rejected": 0

@@ -9977,6 +9977,27 @@
       "promotionBlocker": "La nature commerciale du résultat ne peut pas être établie automatiquement."
     },
     {
+      "id": "candidate-62bb4ec491dd3238",
+      "sourceId": "seasonic-official-index",
+      "externalId": "https://seasonic.com/core-gx-atx-3-v3/",
+      "kind": "product-candidate",
+      "label": "Seasonic CORE GX ATX 3.1 v3 CORE GX ATX 3.1 v3",
+      "description": "Référence repérée dans l’index officiel Seasonic; caractéristiques à contrôler sur la fiche constructeur.",
+      "url": "https://seasonic.com/core-gx-atx-3-v3/",
+      "brand": "Seasonic",
+      "category": "psu",
+      "query": "seasonic-power-supplies",
+      "confidence": "Moyenne",
+      "score": 0.9,
+      "duplicate": false,
+      "status": "À vérifier",
+      "firstSeenAt": "2026-12-20",
+      "triage": "needs-review",
+      "triageReason": "La nature commerciale du résultat ne peut pas être établie automatiquement.",
+      "promotable": false,
+      "promotionBlocker": "La nature commerciale du résultat ne peut pas être établie automatiquement."
+    },
+    {
       "id": "candidate-e32290635dba09f0",
       "sourceId": "seasonic-official-index",
       "externalId": "https://seasonic.com/core-gx-atx-3-2024/",

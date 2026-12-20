@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-20",
   "policy": {
     "pageBudget": 20,
     "fieldLimit": 80,
@@ -14,12 +14,12 @@
     "publishAutomatically": false
   },
   "summary": {
-    "eligibleCandidates": 245,
-    "collected": 245,
+    "eligibleCandidates": 246,
+    "collected": 246,
     "remaining": 0,
     "failures": 0,
-    "rawValues": 4341,
-    "normalizedValues": 599,
+    "rawValues": 4358,
+    "normalizedValues": 602,
     "byCategory": {
       "motherboard": {
         "records": 5,
@@ -30,8 +30,8 @@
         "normalizedValues": 2
       },
       "psu": {
-        "records": 39,
-        "normalizedValues": 114
+        "records": 40,
+        "normalizedValues": 117
       },
       "case": {
         "records": 6,
@@ -43,18 +43,18 @@
       }
     },
     "byConfidence": {
-      "high": 86,
-      "medium": 398,
+      "high": 88,
+      "medium": 399,
       "low": 115
     }
   },
   "lastRun": {
-    "attempted": 6,
-    "collected": 6,
+    "attempted": 1,
+    "collected": 1,
     "limit": 20,
     "mode": "network",
-    "rawValues": 132,
-    "normalizedValues": 8,
+    "rawValues": 17,
+    "normalizedValues": 3,
     "errors": []
   },
   "records": [
@@ -13008,6 +13008,153 @@
         "coolerHeight",
         "fanCount",
         "dimensions"
+      ],
+      "review": {
+        "status": "pending",
+        "reason": "Caractéristiques extraites automatiquement des pages officielles : valeurs brutes conservées, valeurs normalisées à relire. Une caractéristique absente reste inconnue et ne vaut pas une réponse négative."
+      }
+    },
+    {
+      "candidateId": "candidate-62bb4ec491dd3238",
+      "sourceId": "seasonic-official-index",
+      "category": "psu",
+      "brand": "Seasonic",
+      "officialUrl": "https://seasonic.com/core-gx-atx-3-v3/",
+      "collectedAt": "2026-12-20",
+      "coverage": {
+        "rawFields": 17,
+        "normalized": 3
+      },
+      "rawFields": [
+        {
+          "field": "80PLUS®",
+          "value": "Gold",
+          "method": "spec-table"
+        },
+        {
+          "field": "Cybenetics Efficiency Level",
+          "value": "Platinum",
+          "method": "spec-table"
+        },
+        {
+          "field": "Cybenetics Noise Level",
+          "value": "Standard++",
+          "method": "spec-table"
+        },
+        {
+          "field": "Form Factor",
+          "value": "ATX/EPS",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Control",
+          "value": "Smart and Silent Fan Control",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Bearing",
+          "value": "Hydro Dynamic Bearing",
+          "method": "spec-table"
+        },
+        {
+          "field": "MTBF",
+          "value": "40, 000 hours at 40 °C, 15 % - 65 % RH",
+          "method": "spec-table"
+        },
+        {
+          "field": "Cable type",
+          "value": "Individual Black Cables with Braided Pattern",
+          "method": "spec-table"
+        },
+        {
+          "field": "MTBF @ 25 °C, excl. fan",
+          "value": "100, 000 hours",
+          "method": "spec-table"
+        },
+        {
+          "field": "AC Input",
+          "value": "Full Range",
+          "method": "spec-table"
+        },
+        {
+          "field": "Protection",
+          "value": "OCP, OPP, OTP, OVP, SCP, UVP",
+          "method": "spec-table"
+        },
+        {
+          "field": "Regulatory Compliance",
+          "value": "ErP Lot 6, REACH, RoHS, WEEE",
+          "method": "spec-table"
+        },
+        {
+          "field": "Warranty",
+          "value": "7 Years",
+          "method": "spec-table"
+        },
+        {
+          "field": "AC Input",
+          "value": "100 V - 240 V",
+          "method": "spec-table"
+        },
+        {
+          "field": "Cybenetics Efficiency Level",
+          "value": "Gold",
+          "method": "spec-table"
+        },
+        {
+          "field": "Cybenetics Noise Level",
+          "value": "A-",
+          "method": "spec-table"
+        },
+        {
+          "field": "og:description",
+          "value": "Discover Seasonic CORE GX v3: fully modular ATX 3.1 power supplies from 650 W to 1000 W, with 80 PLUS Gold efficiency and a redesigned S-shaped grille.",
+          "method": "meta"
+        }
+      ],
+      "specs": [
+        {
+          "field": "efficiency",
+          "label": "Certification",
+          "rawField": "80PLUS®",
+          "rawValue": "Gold",
+          "value": "80 PLUS Gold",
+          "unit": null,
+          "method": "spec-table",
+          "confidence": "high",
+          "sourceUrl": "https://seasonic.com/core-gx-atx-3-v3/",
+          "collectedAt": "2026-12-20"
+        },
+        {
+          "field": "atxStandard",
+          "label": "Norme ATX",
+          "rawField": "Form Factor",
+          "rawValue": "ATX/EPS",
+          "value": "ATX",
+          "unit": null,
+          "method": "spec-table",
+          "confidence": "medium",
+          "sourceUrl": "https://seasonic.com/core-gx-atx-3-v3/",
+          "collectedAt": "2026-12-20"
+        },
+        {
+          "field": "warrantyYears",
+          "label": "Garantie",
+          "rawField": "Warranty",
+          "rawValue": "7 Years",
+          "value": 7,
+          "unit": "ans",
+          "method": "spec-table",
+          "confidence": "high",
+          "sourceUrl": "https://seasonic.com/core-gx-atx-3-v3/",
+          "collectedAt": "2026-12-20"
+        }
+      ],
+      "missingFields": [
+        "wattage",
+        "modularity",
+        "pcieConnectors",
+        "highPowerConnector"
       ],
       "review": {
         "status": "pending",
