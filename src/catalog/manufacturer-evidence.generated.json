@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-27",
   "summary": {
-    "officialCandidates": 246,
-    "collected": 246,
+    "officialCandidates": 247,
+    "collected": 247,
     "remaining": 0,
     "failures": 0,
     "byStatus": {
       "insufficient-metadata": 0,
-      "page-metadata": 235,
+      "page-metadata": 236,
       "structured-product": 11
     }
   },
@@ -19,6 +19,33 @@
     "errors": []
   },
   "evidence": [
+    {
+      "candidateId": "candidate-02538e12624d9cd6",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LQ360-V2-7th-Gen-Pump-Liquid-Cooler-with-a-Dashboard-Display/2026/23715.shtml",
+      "checkedAt": "2026-12-27",
+      "status": "page-metadata",
+      "identity": {},
+      "page": {
+        "title": "LQ360 V2 - DeepCool",
+        "description": "The LQ360 V2 carries forward the signature LQ experience while advancing what matters most at its core. Powered by DeepCool’s latest 7th-generation pump, it pairs refined cooling performance with three FL12 fans and a distinctive segmented LCD screen. - DeepCool was founded with the mission of providing professional, innovative, high-performance PC hardware and high-quality thermal solutions for enthusiasts across the world.",
+        "canonicalUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LQ360-V2-7th-Gen-Pump-Liquid-Cooler-with-a-Dashboard-Display/2026/23715.shtml"
+      },
+      "properties": [],
+      "match": {
+        "score": 1.0,
+        "signals": [
+          "lq360",
+          "v2"
+        ]
+      },
+      "review": {
+        "status": "pending",
+        "reason": "Métadonnées collectées automatiquement ; identité, variante et caractéristiques à confirmer humainement."
+      }
+    },
     {
       "candidateId": "candidate-0286dc054bebf7b2",
       "sourceId": "patriot-official-index",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-27",
   "policy": {
     "pageBudget": 20,
     "fieldLimit": 80,
@@ -14,12 +14,12 @@
     "publishAutomatically": false
   },
   "summary": {
-    "eligibleCandidates": 246,
-    "collected": 246,
+    "eligibleCandidates": 247,
+    "collected": 247,
     "remaining": 0,
     "failures": 0,
-    "rawValues": 4358,
-    "normalizedValues": 602,
+    "rawValues": 4389,
+    "normalizedValues": 603,
     "byCategory": {
       "motherboard": {
         "records": 5,
@@ -38,13 +38,13 @@
         "normalizedValues": 17
       },
       "cooling": {
-        "records": 161,
-        "normalizedValues": 457
+        "records": 162,
+        "normalizedValues": 458
       }
     },
     "byConfidence": {
       "high": 88,
-      "medium": 399,
+      "medium": 400,
       "low": 115
     }
   },
@@ -53,11 +53,206 @@
     "collected": 1,
     "limit": 20,
     "mode": "network",
-    "rawValues": 17,
-    "normalizedValues": 3,
+    "rawValues": 31,
+    "normalizedValues": 1,
     "errors": []
   },
   "records": [
+    {
+      "candidateId": "candidate-02538e12624d9cd6",
+      "sourceId": "deepcool-official-index",
+      "category": "cooling",
+      "brand": "DeepCool",
+      "officialUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LQ360-V2-7th-Gen-Pump-Liquid-Cooler-with-a-Dashboard-Display/2026/23715.shtml",
+      "collectedAt": "2026-12-27",
+      "coverage": {
+        "rawFields": 31,
+        "normalized": 1
+      },
+      "rawFields": [
+        {
+          "field": "Net Weight",
+          "value": "1866 g",
+          "method": "spec-table"
+        },
+        {
+          "field": "Radiator Dimensions",
+          "value": "402×120×27 mm(L×W×H)",
+          "method": "spec-table"
+        },
+        {
+          "field": "Radiator Material",
+          "value": "Aluminum",
+          "method": "spec-table"
+        },
+        {
+          "field": "Tube length",
+          "value": "410 mm",
+          "method": "spec-table"
+        },
+        {
+          "field": "Pump Dimensions",
+          "value": "94×88×68 mm(L×W×H)",
+          "method": "spec-table"
+        },
+        {
+          "field": "Pump Speed",
+          "value": "2500~3000 RPM±10%",
+          "method": "spec-table"
+        },
+        {
+          "field": "Pump Connector",
+          "value": "4-pin PWM",
+          "method": "spec-table"
+        },
+        {
+          "field": "Pump Rated Voltage",
+          "value": "12 VDC",
+          "method": "spec-table"
+        },
+        {
+          "field": "Pump Rated Current",
+          "value": "0.38 A",
+          "method": "spec-table"
+        },
+        {
+          "field": "Pump Power Consumption",
+          "value": "4.56 W",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Dimensions",
+          "value": "120×120×25 mm(L×W×H)",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Speed",
+          "value": "500~2150 RPM±10%",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Airflow",
+          "value": "55 CFM",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Air Pressure",
+          "value": "2.82 mmAq",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Noise",
+          "value": "≤32 dB(A)",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Connector",
+          "value": "4-pin PWM",
+          "method": "spec-table"
+        },
+        {
+          "field": "Bearing Type",
+          "value": "Fluid Dynamic Bearing",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Rated Voltage",
+          "value": "12 VDC",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Rated Current",
+          "value": "0.15 A",
+          "method": "spec-table"
+        },
+        {
+          "field": "Fan Power Consumption",
+          "value": "1.8 W",
+          "method": "spec-table"
+        },
+        {
+          "field": "LED Type",
+          "value": "Addressable RGB LED",
+          "method": "spec-table"
+        },
+        {
+          "field": "LED Connector",
+          "value": "3-pin(+5V-D-G)",
+          "method": "spec-table"
+        },
+        {
+          "field": "LED Rated Voltage",
+          "value": "5 VDC",
+          "method": "spec-table"
+        },
+        {
+          "field": "LED Power Consumption",
+          "value": "3.0 W（PUMP）/ 8.25 W（FAN×3）",
+          "method": "spec-table"
+        },
+        {
+          "field": "Display Type",
+          "value": "LED Digital Display",
+          "method": "spec-table"
+        },
+        {
+          "field": "Display Module Rated Voltage",
+          "value": "5 VDC",
+          "method": "spec-table"
+        },
+        {
+          "field": "Display Module Power Consumption",
+          "value": "0.4 W",
+          "method": "spec-table"
+        },
+        {
+          "field": "Display Area",
+          "value": "53.9×49.15 mm",
+          "method": "spec-table"
+        },
+        {
+          "field": "EAN",
+          "value": "6933412730514",
+          "method": "spec-table"
+        },
+        {
+          "field": "P/N",
+          "value": "R-LQ360-BKASMC-G-2",
+          "method": "spec-table"
+        },
+        {
+          "field": "og:description",
+          "value": "The LQ360 V2 carries forward the signature LQ experience while advancing what matters most at its core. Powered by DeepCool’s latest 7th-generation pump, it pairs refined cooling performance with three FL12 fans and a distinctive segmented LCD screen. - DeepCool was founded with the mission of providing professional, innovative, high-performance PC hardware and high-quality thermal solutions for e",
+          "method": "meta"
+        }
+      ],
+      "specs": [
+        {
+          "field": "fanSize",
+          "label": "Taille des ventilateurs",
+          "rawField": "Fan Dimensions",
+          "rawValue": "120×120×25 mm(L×W×H)",
+          "value": 120,
+          "unit": "mm",
+          "method": "spec-table",
+          "confidence": "medium",
+          "sourceUrl": "https://global.deepcool.com/products/Cooling/cpuliquidcoolers/LQ360-V2-7th-Gen-Pump-Liquid-Cooler-with-a-Dashboard-Display/2026/23715.shtml",
+          "collectedAt": "2026-12-27"
+        }
+      ],
+      "missingFields": [
+        "coolerType",
+        "sockets",
+        "radiatorSize",
+        "coolerHeight",
+        "fanCount",
+        "dimensions"
+      ],
+      "review": {
+        "status": "pending",
+        "reason": "Caractéristiques extraites automatiquement des pages officielles : valeurs brutes conservées, valeurs normalisées à relire. Une caractéristique absente reste inconnue et ne vaut pas une réponse négative."
+      }
+    },
     {
       "candidateId": "candidate-0286dc054bebf7b2",
       "sourceId": "patriot-official-index",
